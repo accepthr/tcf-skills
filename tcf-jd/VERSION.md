@@ -1,7 +1,7 @@
 # TCF JD skill: latest version
 
 Version: 0.4.1
-Must update: no
+Must update: yes
 Released: 2026-12-04
 What changed: Test only.
 
